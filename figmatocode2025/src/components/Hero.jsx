@@ -10,7 +10,7 @@ export default function Hero() {
     backgroundAttachment:"",
       }}
     >
-      {/* Overlay sombre pour améliorer la lisibilité du texte */}
+      {/* Overlay sombre */}
       <div className="absolute inset-0 "></div>
       <p className=" hover:bg-[#ECECEC]  border border-[#ECECEC] text-[#ECECEC] py-0 md:py-2  px-4 rounded-full hover:text-black -mt-30 md:mt-28 ">
             We just raised $20M in Series B. Learn more

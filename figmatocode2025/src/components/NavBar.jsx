@@ -79,7 +79,7 @@ export default function Navbar() {
             </li>
           </ul>
 
-          {/* Bouton poussé tout en bas */}
+         
           <div className="mt-auto">
             <button className="w-full bg-[#0B0121] border border-[#ECECEC] text-[#ECECEC] py-3 px-4 rounded-full text-lg">
               Talk to an expert
